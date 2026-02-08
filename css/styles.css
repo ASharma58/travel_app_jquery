@@ -1,0 +1,269 @@
+/*  Ashkanda Sharma 8989098*/
+/*Base style for all pages*/
+body {
+   font-family: 'Lora', sans-serif;
+   margin: 0;
+   padding: 0;
+   background-image: linear-gradient( rgba(255, 0, 0, 0), rgb(236, 233, 233));
+}
+
+/*header styling*/
+header {
+   background-color: #333;
+   color: whitesmoke;
+   padding: 1em 0;
+   text-align: center;
+}
+
+/*nav bar styling*/
+nav ul {
+   list-style: none;
+   margin: 0;
+   padding: 0;
+}
+
+nav ul li {
+   display: inline;
+   margin-right: 20px;
+}
+
+nav ul li a {
+   color: whitesmoke;
+   text-decoration: none;
+   transition: color 0.3s ease;
+   /* transition effect for hover*/
+}
+
+/*hover effect*/
+nav ul li a:hover {
+   color: #7196d6;
+   text-decoration: underline;
+}
+
+/*hero section*/
+.hero-section {
+   background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(114, 112, 112, 0.4)),
+      url("../images/hero.jpg") no-repeat center center;
+   background-size: cover;
+   padding: 150px 0;
+   text-align: center;
+   color: whitesmoke;
+}
+
+
+/*gallery section*/
+.gallery-section {
+   padding: 20px;
+   text-align: center;
+}
+
+.gallery-section h2 {
+   color: #021b35;
+}
+
+/*bxSlider*/
+.bxslider {
+   margin: 0;
+   padding: 0;
+   list-style: none;
+   height: 450px;
+   position: relative;
+   overflow: hidden;
+}
+
+.bxslider li {
+   margin: 0;
+   height: 100%;
+   position: relative;
+}
+
+.bxslider img {
+   width: 100%;
+   height: 100%;
+   display: block;
+   object-fit: cover;
+}
+
+/*tab-section*/
+.tabs-section {
+   padding: 20px;
+   text-align: center;
+}
+
+#tabs ul {
+   padding: 0;
+   margin: 0;
+   list-style: none;
+   display: flex;
+   justify-content: center;
+}
+
+#tabs ul li {
+   margin-right: 10px;
+}
+
+#tabs ul li a {
+   text-decoration: none;
+   color: #333;
+   padding: 10px 20px;
+   display: block;
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#tabs ul li a:hover {
+   background-color: #5d6fbf;
+   color: whitesmoke;
+}
+
+#tabs .ui-tabs-panel {
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   padding: 20px;
+   background-image: linear-gradient(to right, rgba(255, 0, 0, 0), rgb(226, 244, 253));
+}
+#tabs-heading{
+   text-align: center;
+   color: #021b35;
+}
+/*Footer styles*/
+footer {
+   background-color: #333;
+   color: whitesmoke;
+   text-align: center;
+   padding: 1em 0;
+   width: 100%;
+   bottom: 0;
+}
+
+/*destination page- gallery styles*/
+.destination-gallery {
+   padding: 20px;
+   text-align: center;
+}
+
+.destination-gallery a {
+   display: inline-block;
+   width: 100%;
+   max-width: 300px;
+   margin: 10px;
+}
+
+.destination-gallery img {
+   width: 100%;
+   height: auto;
+   border-radius: 8px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/*common style*/
+.tabs-section h6,.destinations-section h1,
+h6,
+.roll-over h1,
+h6 ,#gallery-heading{
+   text-align: center;
+   color: #021b35;
+}
+/*destinations and rollover style*/
+/*main heading*/
+.main-heading {
+   font-size: 1.25rem;
+   color: #07448a;
+   cursor: pointer;
+   margin: 10px 0;
+   padding: 8px 12px;
+   background-color: #ACC8E5;
+   border-radius: 4px;
+   transition: background-color 0.3s ease, color 0.3s ease;
+   text-align: center;
+}
+
+.main-heading :hover {
+   background-color: #0d0054;
+   color: whitesmoke;
+}
+
+/* List styles */
+ul {
+   list-style-type: none;
+   padding: 0;
+}
+
+/* Hidden class */
+.hidden {
+   display: none;
+   margin: 10px 0;
+   padding: 10px;
+   color: rgb(0, 0, 0);
+   background-color: #cecece;
+   border: 1px solid #DDDDDD;
+   border-radius: 4px;
+   box-shadow: 0 5px 4px rgba(0, 0, 0, 0.5);
+   text-align: justify;
+}
+
+/*Contact Page Styling*/
+#contact {
+   background-color: #ACC8E5;
+   border: 1px slid #DDDDDD;
+   border-radius: 8px;
+   padding: 20px;
+   box-shadow: 1 4px 8px rgba(0, 0, 0, 0.1);
+   max-width: 600px;
+   margin: 20px auto;
+}
+
+/* Contact section heading */
+#contact h1 {
+   color: #003366;
+   text-align: center;
+}
+
+/*Form Styling*/
+.form-group {
+   margin-bottom: 15px;
+}
+
+label {
+   display: block;
+   margin-bottom: 5px;
+   font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+   width: 95%;
+   padding: 10px;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+}
+
+textarea {
+   height: 100px;
+   resize: vertical;
+}
+
+button {
+   display: block;
+   width: 98%;
+   padding: 10px;
+   background-color: #07448a;
+   border: none;
+   color: whitesmoke;
+   font-size: 16px;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+button:hover {
+   background-color: #404b7d;
+}
+
+.error-message {
+   color: red;
+   font-size: 0.9em;
+   margin-top: 5px;
+}

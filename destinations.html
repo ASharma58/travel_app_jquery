@@ -1,0 +1,93 @@
+<!-- Ashkanda Sharma, 8989098 -->
+<!-- Note: All images are royalty free -->
+<!--ARIA added for accessibility -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+</head>
+
+<body>
+    <header>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="destinations.html">Explore Destinations</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="destinations-section" aria-labelledby="destinations-heading">
+            <h1 id="destinations-heading">Explore More Destinations</h1>
+            <h6>Click on the images to know about them.</h6>
+        </section>
+        <div class="destination-gallery" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Destination Gallery</h2>
+            <a href="images/destination4.png" data-lightbox="destination-gallery" data-title="Majestic Qutub Minar">
+                <img src="images/destination4.png" alt="Qutub Minar" aria-describedby="qutub-minar-info">
+            </a>
+            <a href="images/destination5.png" data-lightbox="destination-gallery"
+                data-title="Mysore Palace Of Karnataka">
+                <img src="images/destination5.png" alt="Mysore palace" aria-describedby="mysore-palace-info">
+            </a>
+            <a href="images/destination6.png" data-lightbox="destination-gallery"
+                data-title="Historical Humayun's Tomb">
+                <img src="images/destination6.png" alt="Humayun Tomb" aria-describedby="humayun-tomb-info">
+            </a>
+        </div>
+        <section class="roll-over" aria-labelledby="fun-facts-heading">
+            <h1 id="fun-facts-heading">Fun Facts About India!</h1>
+            <h6>Hover over them to know more about them.</h6>
+            <ul id="fun-facts">
+                <li>
+                    <h3 class="main-heading" id="yoga-heading">The Origin Of Yoga</h3>
+                    <p class="hidden" id="yoga-info">Yoga originated in ancient India over 5,000 years ago. It is not
+                        only a physical
+                        practice but also a spiritual and philosophical system that aims to unify the mind, body, and
+                        spirit</p>
+                </li>
+                <li>
+                    <h3 class="main-heading" id="chess-heading">Invention Of Chess</h3>
+                    <p class="hidden" id="chess-info">Chess was invented in India. The game was known as "Chaturanga" in
+                        ancient India.
+                    </p>
+                </li>
+                <li>
+                    <h3 class="main-heading" id="wettest-place-heading">Wettest Place on Earth</h3>
+                    <p class="hidden" id="wettest-place-info">India is home to the wettest place on Earth - Mawsynram, a
+                        village in the Khasi
+                        Hills of Meghalaya, which receives the highest average annual rainfall.</p>
+                </li>
+                <li>
+                    <h3 class="main-heading" id="languages-heading">India's Diverse Languages</h3>
+                    <p class="hidden" id="languages-info">India is home to more than 2,000 distinct ethnic groups and
+                        over 1,600 spoken
+                        languages. Hindi and English are the official languages, but there are 21 other officially
+                        recognized languages.</p>
+                </li>
+                <li>
+                    <h3 class="main-heading" id="democracy-heading">World's Largest Democracy</h3>
+                    <p class="hidden" id="democracy-info">India is the world's largest democracy by population. With
+                        over 1.4 billion
+                        people, it has a diverse electorate and conducts one of the largest democratic elections in the
+                        world</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Travel Blog</p>
+    </footer>
+</body>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+<script src="js/scripts.js"></script>
+
+</html>

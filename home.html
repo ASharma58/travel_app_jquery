@@ -1,0 +1,109 @@
+<!-- Ashkanda Sharma, 8989098 -->
+<!-- Note: All images are royalty free -->
+<!--ARIA added for accessibility -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.css">
+</head>
+
+<body>
+    <header>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="home.html" aria-current="page">Home</a></li>
+                <li><a href="destinations.html">Explore Destinations</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <h1>Welcome to my Travel Blog!</h1>
+            <p>Explore India with me!</p>
+        </section>
+        <section class="gallery-section" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Popular Travel Destinations in India</h2>
+            <ul id="slider" class="bxslider" aria-live="polite">
+                <li><img src="images/destination1.png"
+                        alt="Iconic white marble mausoleum, a UNESCO World Heritage site."
+                        title="Iconic white marble mausoleum, a UNESCO World Heritage site."></li>
+                <li><img src="images/destination2.png"
+                        alt="The Himalayas are the highest mountain range in the world, home to Mount Everest and stunning landscapes across five countries."
+                        title="The Himalayas are the highest mountain range in the world, home to Mount Everest and stunning landscapes across five countries.">
+                </li>
+                <li><img src="images/destination3.png"
+                        alt="Jal Mahal is a picturesque 18th-century palace set in the middle of Man Sagar Lake in Jaipur, Rajasthan."
+                        title="Jal Mahal is a picturesque 18th-century palace set in the middle of Man Sagar Lake in Jaipur, Rajasthan.">
+                </li>
+            </ul>
+        </section>
+        <section class="tabs-section" aria-labelledby="tabs-heading">
+            <h2 id="tabs-heading">Travel Tips!</h2>
+            <h6>Hover over them to know more about them.</h6>
+            <div id="tabs" role="tablist" aria-labelledby="tabs-heading">
+                <ul role="tablist">
+                    <li><a href="#tab-1" role="tab" aria-controls="tab-1" aria-selected="true">Packing</a></li>
+                    <li><a href="#tabs-2" role="tab" aria-controls="tabs-2">Safety</a></li>
+                    <li><a href="#tabs-3" role="tab" aria-controls="tabs-3">Budgeting</a></li>
+                </ul>
+                <div id="tab-1" role="tabpanel" aria-labelledby="tab-1">
+                    <h3>Packing tips and tricks.</h3>
+                    <p>When packing for a trip to India, it's essential to consider the diverse climates and cultural
+                        norms. Opt for lightweight and breathable fabrics like cotton and linen to
+                        stay cool in the hot and humid weather. Layering is also important for cooler evenings or
+                        mountainous regions, so include light jackets or sweaters. Respect local customs
+                        by packing modest clothing, such as long skirts or trousers and tops with sleeves, particularly
+                        when visiting temples or rural areas. Bright colors and patterns are popular,
+                        but lighter colors are practical for daytime wear. Comfortable walking shoes are a must for
+                        exploring cities and historical sites, while sandals or flip-flops are useful for
+                        hot climates and hotel use. Don't forget sun protection items like sunglasses, a wide-brimmed
+                        hat, and sunscreen. Depending on the season, a lightweight rain jacket or umbrella
+                        may also be necessary. A travel health kit with necessary medications, hand sanitizer, and
+                        mosquito repellent will keep you prepared, and using a reusable water bottle with a
+                        filter helps you stay hydrated while reducing plastic waste.</p>
+                </div>
+                <div id="tabs-2" role="tabpanel" aria-labelledby="tabs-2">
+                    <h3>Travel safety advice.</h3>
+                    <p>When traveling in India, prioritize safety by researching your destination for local customs,
+                        laws,
+                        and health advisories. Keep copies of important documents separate from originals and have
+                        emergency
+                        contact information handy.
+                        Use a money belt for cash and valuables, and notify your bank of your travel plans. Stay alert
+                        in
+                        crowded areas, avoid risky regions, and choose reputable transportation services. These steps
+                        will
+                        help ensure a safer trip.</p>
+                </div>
+                <div id="tabs-3" role="tabpanel" aria-labelledby="tabs-3">
+                    <h3>How to travel on a budget.</h3>
+                    <p>When budgeting for India, plan for accommodation, food, transportation, and activities. Opt for
+                        affordable lodging such as guesthouses or budget hotels to save on accommodation costs. Enjoy a
+                        variety of inexpensive and delicious street food or local dining options. Utilize public
+                        transport or budget airlines for economical travel within and between cities. Allocate funds for
+                        entry fees to attractions, and consider setting aside extra money for unforeseen expenses or
+                        emergencies.
+                        It's also a good idea to carry some cash for small purchases and use credit or debit cards for
+                        larger expenses.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Travel Blog</p>
+    </footer>
+</body>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
+<script src="js/scripts.js"></script>
+
+</html>
